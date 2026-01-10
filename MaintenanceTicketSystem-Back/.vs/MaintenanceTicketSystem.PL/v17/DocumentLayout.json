@@ -1,0 +1,417 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{221A1423-11CA-402C-8CAF-7A70103DB9D7}|MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.PL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.pl\\controllers\\ticketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{221A1423-11CA-402C-8CAF-7A70103DB9D7}|MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.PL.csproj|solutionrelative:maintenanceticketsystem.pl\\controllers\\ticketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{221A1423-11CA-402C-8CAF-7A70103DB9D7}|MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.PL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.pl\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{221A1423-11CA-402C-8CAF-7A70103DB9D7}|MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.PL.csproj|solutionrelative:maintenanceticketsystem.pl\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.bll\\services\\ticketservice\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|solutionrelative:maintenanceticketsystem.bll\\services\\ticketservice\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.bll\\services\\ticketservice\\iticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|solutionrelative:maintenanceticketsystem.bll\\services\\ticketservice\\iticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.bll\\services\\authservice\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|solutionrelative:maintenanceticketsystem.bll\\services\\authservice\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.bll\\services\\authservice\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|solutionrelative:maintenanceticketsystem.bll\\services\\authservice\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.bll\\dtos\\ticketdtos\\ticketsummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|solutionrelative:maintenanceticketsystem.bll\\dtos\\ticketdtos\\ticketsummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.bll\\dtos\\ticketdtos\\ticketdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|solutionrelative:maintenanceticketsystem.bll\\dtos\\ticketdtos\\ticketdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.bll\\dtos\\ticketdtos\\statushistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|solutionrelative:maintenanceticketsystem.bll\\dtos\\ticketdtos\\statushistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.bll\\dtos\\ticketdtos\\createticketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|solutionrelative:maintenanceticketsystem.bll\\dtos\\ticketdtos\\createticketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.bll\\dtos\\ticketdtos\\createcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|solutionrelative:maintenanceticketsystem.bll\\dtos\\ticketdtos\\createcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.bll\\dtos\\ticketdtos\\commentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|solutionrelative:maintenanceticketsystem.bll\\dtos\\ticketdtos\\commentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.bll\\dtos\\ticketdtos\\attachmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|solutionrelative:maintenanceticketsystem.bll\\dtos\\ticketdtos\\attachmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ED34B3F-3420-430A-BFCB-C76C842C5B61}|MaintenanceTicketSystem.DAL\\MaintenanceTicketSystem.DAL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.dal\\context\\storecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ED34B3F-3420-430A-BFCB-C76C842C5B61}|MaintenanceTicketSystem.DAL\\MaintenanceTicketSystem.DAL.csproj|solutionrelative:maintenanceticketsystem.dal\\context\\storecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ED34B3F-3420-430A-BFCB-C76C842C5B61}|MaintenanceTicketSystem.DAL\\MaintenanceTicketSystem.DAL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.dal\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ED34B3F-3420-430A-BFCB-C76C842C5B61}|MaintenanceTicketSystem.DAL\\MaintenanceTicketSystem.DAL.csproj|solutionrelative:maintenanceticketsystem.dal\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ED34B3F-3420-430A-BFCB-C76C842C5B61}|MaintenanceTicketSystem.DAL\\MaintenanceTicketSystem.DAL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.dal\\models\\ticketstatushistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ED34B3F-3420-430A-BFCB-C76C842C5B61}|MaintenanceTicketSystem.DAL\\MaintenanceTicketSystem.DAL.csproj|solutionrelative:maintenanceticketsystem.dal\\models\\ticketstatushistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ED34B3F-3420-430A-BFCB-C76C842C5B61}|MaintenanceTicketSystem.DAL\\MaintenanceTicketSystem.DAL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.dal\\models\\ticketcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ED34B3F-3420-430A-BFCB-C76C842C5B61}|MaintenanceTicketSystem.DAL\\MaintenanceTicketSystem.DAL.csproj|solutionrelative:maintenanceticketsystem.dal\\models\\ticketcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ED34B3F-3420-430A-BFCB-C76C842C5B61}|MaintenanceTicketSystem.DAL\\MaintenanceTicketSystem.DAL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.dal\\models\\ticketattachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ED34B3F-3420-430A-BFCB-C76C842C5B61}|MaintenanceTicketSystem.DAL\\MaintenanceTicketSystem.DAL.csproj|solutionrelative:maintenanceticketsystem.dal\\models\\ticketattachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ED34B3F-3420-430A-BFCB-C76C842C5B61}|MaintenanceTicketSystem.DAL\\MaintenanceTicketSystem.DAL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.dal\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ED34B3F-3420-430A-BFCB-C76C842C5B61}|MaintenanceTicketSystem.DAL\\MaintenanceTicketSystem.DAL.csproj|solutionrelative:maintenanceticketsystem.dal\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{221A1423-11CA-402C-8CAF-7A70103DB9D7}|MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.PL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{221A1423-11CA-402C-8CAF-7A70103DB9D7}|MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.PL.csproj|solutionrelative:maintenanceticketsystem.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{221A1423-11CA-402C-8CAF-7A70103DB9D7}|MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.PL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.pl\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{221A1423-11CA-402C-8CAF-7A70103DB9D7}|MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.PL.csproj|solutionrelative:maintenanceticketsystem.pl\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.bll\\dtos\\authdtos\\usersummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|solutionrelative:maintenanceticketsystem.bll\\dtos\\authdtos\\usersummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.bll\\dtos\\authdtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|solutionrelative:maintenanceticketsystem.bll\\dtos\\authdtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|d:\\github\\maintenanceticketsystem\\maintenanceticketsystem.pl\\maintenanceticketsystem.bll\\dtos\\authdtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34B3760A-B9CB-4FDC-A767-9F2B0E2F8F38}|MaintenanceTicketSystem.BLL\\MaintenanceTicketSystem.BLL.csproj|solutionrelative:maintenanceticketsystem.bll\\dtos\\authdtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 717,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\Services\\AuthService\\AuthService.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.BLL\\Services\\AuthService\\AuthService.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\Services\\AuthService\\AuthService.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.BLL\\Services\\AuthService\\AuthService.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAADwv2MAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:01:02.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\Services\\AuthService\\IAuthService.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.BLL\\Services\\AuthService\\IAuthService.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\Services\\AuthService\\IAuthService.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.BLL\\Services\\AuthService\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:02:50.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ITicketService.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\Services\\TicketService\\ITicketService.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.BLL\\Services\\TicketService\\ITicketService.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\Services\\TicketService\\ITicketService.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.BLL\\Services\\TicketService\\ITicketService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:03:01.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TicketService.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\Services\\TicketService\\TicketService.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.BLL\\Services\\TicketService\\TicketService.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\Services\\TicketService\\TicketService.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.BLL\\Services\\TicketService\\TicketService.cs",
+              "ViewState": "AgIAAAcBAAAAAAAAAAAswCMBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:03:04.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.PL\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.PL\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.PL\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.PL\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCcAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:06:29.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TicketsController.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.PL\\Controllers\\TicketsController.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.PL\\Controllers\\TicketsController.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.PL\\Controllers\\TicketsController.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.PL\\Controllers\\TicketsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAHYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:06:37.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TicketSummaryDto.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\TicketSummaryDto.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\TicketSummaryDto.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\TicketSummaryDto.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\TicketSummaryDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:00:53.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TicketDetailDto.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\TicketDetailDto.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\TicketDetailDto.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\TicketDetailDto.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\TicketDetailDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:00:50.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StatusHistoryDto.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\StatusHistoryDto.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\StatusHistoryDto.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\StatusHistoryDto.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\StatusHistoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:00:49.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateTicketDto.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\CreateTicketDto.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\CreateTicketDto.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\CreateTicketDto.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\CreateTicketDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:00:48.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateCommentDto.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\CreateCommentDto.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\CreateCommentDto.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\CreateCommentDto.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\CreateCommentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:00:47.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CommentDto.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\CommentDto.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\CommentDto.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\CommentDto.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\CommentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:00:46.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AttachmentDto.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\AttachmentDto.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\AttachmentDto.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\AttachmentDto.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.BLL\\DTOs\\TicketDTOs\\AttachmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:00:45.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StoreContext.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.DAL\\Context\\StoreContext.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.DAL\\Context\\StoreContext.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.DAL\\Context\\StoreContext.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.DAL\\Context\\StoreContext.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAcwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:06:01.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.DAL\\Models\\User.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.DAL\\Models\\User.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.DAL\\Models\\User.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.DAL\\Models\\User.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:06:24.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TicketStatusHistory.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.DAL\\Models\\TicketStatusHistory.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.DAL\\Models\\TicketStatusHistory.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.DAL\\Models\\TicketStatusHistory.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.DAL\\Models\\TicketStatusHistory.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:06:22.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TicketComment.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.DAL\\Models\\TicketComment.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.DAL\\Models\\TicketComment.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.DAL\\Models\\TicketComment.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.DAL\\Models\\TicketComment.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:06:20.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TicketAttachment.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.DAL\\Models\\TicketAttachment.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.DAL\\Models\\TicketAttachment.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.DAL\\Models\\TicketAttachment.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.DAL\\Models\\TicketAttachment.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:06:19.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.DAL\\Models\\Ticket.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.DAL\\Models\\Ticket.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.DAL\\Models\\Ticket.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.DAL\\Models\\Ticket.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:06:16.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.PL\\Program.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.PL\\Program.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.PL\\Program.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.PL\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:09:20.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.PL\\appsettings.json",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.PL\\appsettings.json",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.PL\\appsettings.json",
+              "RelativeToolTip": "MaintenanceTicketSystem.PL\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-09T21:09:12.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserSummaryDto.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\DTOs\\AuthDTOs\\UserSummaryDto.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.BLL\\DTOs\\AuthDTOs\\UserSummaryDto.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\DTOs\\AuthDTOs\\UserSummaryDto.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.BLL\\DTOs\\AuthDTOs\\UserSummaryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:00:39.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\DTOs\\AuthDTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.BLL\\DTOs\\AuthDTOs\\RegisterDto.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\DTOs\\AuthDTOs\\RegisterDto.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.BLL\\DTOs\\AuthDTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:00:32.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\DTOs\\AuthDTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "MaintenanceTicketSystem.BLL\\DTOs\\AuthDTOs\\LoginDto.cs",
+              "ToolTip": "D:\\github\\MaintenanceTicketSystem\\MaintenanceTicketSystem.PL\\MaintenanceTicketSystem.BLL\\DTOs\\AuthDTOs\\LoginDto.cs",
+              "RelativeToolTip": "MaintenanceTicketSystem.BLL\\DTOs\\AuthDTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:00:19.781Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
